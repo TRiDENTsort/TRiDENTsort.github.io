@@ -4,7 +4,7 @@ The catalog data lives in [./songlist.json](./songlist.json). [./songlist.js](./
 
 ## Editing the Songlist in the Editor
 
-Open the **Catalog Editor**, either https://127.0.0.1:8000/editor.html (must start web server first, see [Testing Locally](../.github/CONTRIBUTING.md#testing-locally)) or `editor.html` locally, and edit through a form. 
+Open the **Catalog Editor**, either https://127.0.0.1:8000/editor.html (must start web server first, see [Testing Locally](../.github/CONTRIBUTING.md#testing-locally)) or `editor.html` locally, and edit through a form.
 It auto-loads the current catalog, validates as you go, and produces a downloadable `songlist.json` to drop back into this folder.
 
 ## Editing `songlist.json` Manually
@@ -17,7 +17,7 @@ The file is a JSON array of album objects. Here's one of each kind: a full album
     "id": "dux",
     "title": "DUX",
     "year": 2024,
-    "cover": "img/albums/dux.png",
+    "cover": "img/albums/DUX.png",
     "songs": [
       { "title": "Opening -follow the DUX-" },
       { "title": "KICKASS" },
@@ -28,7 +28,7 @@ The file is a JSON array of album objects. Here's one of each kind: a full album
     "id": "meihi-tensei",
     "title": "メイヒテンセイ (Meihi Tensei)",
     "year": 2026,
-    "cover": "img/albums/meihiTensei.png",
+    "cover": "img/albums/MeihiTensei.png",
     "isSingle": true,
     "songs": [{ "title": "メイヒテンセイ", "translation": "Meihi Tensei" }]
   },
@@ -59,7 +59,7 @@ Songs that appear on more than one album are de-duplicated so they show only onc
 ## Field names
 
 | Field name          | Required? | Description                                                                                                                                        |
-|---------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------------- | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
 | id                  | yes       | unique kebab-case slug (used as DOM value, must be unique)                                                                                         |
 | title               | yes       | human-readable album name in any language (shown in UI)                                                                                            |
 | year                | yes       | release year (used to sort albums chronologically)                                                                                                 |
@@ -68,4 +68,4 @@ Songs that appear on more than one album are de-duplicated so they show only onc
 | songs / title       | yes       | the title of the song in any language                                                                                                              |
 | songs / translation | no        | English / romaji rendering shown as subtext                                                                                                        |
 | isSingle            | no        | set to `true` if this is a standalone single. The song will get bundled into the "Singles" tile on the album grid instead of getting its own tile. |
-| isCover             | no        | set to `true` if this is a cover of another artist's song, gets bundled into the "Covers" tile so they can be excluded as a group.                |
+| isCover             | no        | set to `true` if this is a cover of another artist's song, gets bundled into the "Covers" tile so they can be excluded as a group.                 |
