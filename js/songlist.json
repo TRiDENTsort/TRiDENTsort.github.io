@@ -301,5 +301,23 @@
         "translation": "Meihi Tensei"
       }
     ]
+  },
+  {
+    "id": "yeeet",
+    "title": "Yeeet!",
+    "year": 2026,
+    "cover": "img/albums/yeeet.jpg",
+    "songs": [
+      {
+        "title": "Good Call"
+      },
+      {
+        "title": "メイヒテンセイ",
+        "translation": "Meihi Tensei"
+      },
+      {
+        "title": "Bloom"
+      }
+    ]
   }
 ]
